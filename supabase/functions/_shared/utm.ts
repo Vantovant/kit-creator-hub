@@ -12,8 +12,20 @@ function clean(value: string): string {
   return v || "unknown";
 }
 
+const HTML_TAG = /<\/?[a-z][^>]*>/i;
+const HREF_ATTR = /(\bhref\s*=\s*)(["'])([^"']*)\2/gi;
+
+// For HTML bodies only URLs inside href="..." / href='...' are rewritten; visible text between
+// tags is never changed. Plain-text bodies are tagged everywhere.
 export function tagSiteLinks(text: string, tags: UtmTags): string {
   if (!text || typeof text !== "string") return text;
+  if (HTML_TAG.test(text)) {
+    return text.replace(HREF_ATTR, (_m, pre, q, val) => `${pre}${q}${tagUrls(val, tags)}${q}`);
+  }
+  return tagUrls(text, tags);
+}
+
+function tagUrls(text: string, tags: UtmTags): string {
   const qs = `utm_source=${clean(tags.source)}&utm_medium=${clean(tags.medium)}&utm_campaign=${clean(tags.campaign)}`;
   return text.replace(SITE_LINK, (raw) => {
     const trailMatch = raw.match(TRAILING);

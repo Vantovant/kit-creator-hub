@@ -4,33 +4,18 @@
 const APP_URL = "https://kit-clone-dashboard.lovable.app";
 
 export const EMAIL_SIGNATURE_HTML = `
-<table cellpadding="0" cellspacing="0" border="0" style="font-family: Arial, Helvetica, sans-serif; max-width: 540px; margin-top: 24px; border-top: 2px solid #1a3a8a; padding-top: 16px;">
+<table cellpadding="0" cellspacing="0" border="0" style="border-top:2px solid #2563eb;padding-top:14px;margin-top:24px;max-width:540px">
   <tr>
-    <td style="vertical-align: top; padding-right: 16px;">
-      <img src="https://kit-clone-dashboard.lovable.app/assets/logo-mlm.jpg" alt="Online Course For MLM" width="90" height="68" style="border-radius: 6px; display: block; object-fit: cover;" />
+    <td style="vertical-align:top;padding-right:18px">
+      <img src="https://getwellafrica.com/images/logo.png" alt="Get Well Africa" width="110" style="display:block;width:110px;height:auto">
     </td>
-    <td style="vertical-align: top;">
-      <p style="margin: 0 0 2px 0; font-size: 16px; font-weight: bold; color: #1a1a1a;">Vanto Vanto</p>
-      <p style="margin: 0 0 2px 0; font-size: 13px; color: #1a3a8a; font-weight: 600;">Founder — Vanto Zazi</p>
-      <p style="margin: 0 0 8px 0; font-size: 12px; color: #666;">Master AI. Recruit Smart. Grow Fast.</p>
-      <table cellpadding="0" cellspacing="0" border="0">
-        <tr>
-          <td style="padding-right: 6px;">
-            <span style="font-size: 12px; color: #666;">📧</span>
-          </td>
-          <td>
-            <a href="mailto:vanto@onlinecourseformlm.com" style="font-size: 13px; color: #333; text-decoration: none;">vanto@onlinecourseformlm.com</a>
-          </td>
-        </tr>
-        <tr>
-          <td style="padding-right: 6px; padding-top: 4px;">
-            <span style="font-size: 12px; color: #666;">🌐</span>
-          </td>
-          <td style="padding-top: 4px;">
-            <a href="https://getwellafrica.com" style="font-size: 13px; color: #1a3a8a; text-decoration: none; font-weight: 500;">getwellafrica.com</a>
-          </td>
-        </tr>
-      </table>
+    <td style="vertical-align:top;font-family:Arial,sans-serif;font-size:14px;line-height:1.55">
+      <strong style="font-size:20px;color:#202124">Vanto Vanto</strong><br>
+      <span style="color:#1744a0;font-weight:bold">Founder &amp; Independent Sponsor | Get Well Africa</span><br>
+      Accredited Distributor of APLGO<br><br>
+      WhatsApp: <a href="https://wa.me/27790831530">+27 79 083 1530</a><br>
+      <a href="https://getwellafrica.com">getwellafrica.com</a><br>
+      <a href="https://getwellafrica.com/shop">Shop online</a>
     </td>
   </tr>
 </table>

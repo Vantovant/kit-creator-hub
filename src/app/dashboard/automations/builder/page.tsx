@@ -121,8 +121,8 @@ export default function AutomationBuilderPage() {
       name: name.trim(),
       description: description.trim() || null,
       trigger_type: triggerType,
-      trigger_config: triggerConfig as unknown as Json,
-      workflow: workflow as unknown as Json,
+      trigger_config: triggerConfig as unknown as NonNullable<Json>,
+      workflow: workflow as unknown as NonNullable<Json>,
       status,
       user_id: user.id,
     };
